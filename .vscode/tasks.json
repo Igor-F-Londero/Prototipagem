@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar módulo 01 (Buffer Circular)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-g",
+                "src/01_array_buffer_circular/buffer_circular.cpp",
+                "src/01_array_buffer_circular/main.cpp",
+                "-o",
+                "build/01_buffer_circular"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
