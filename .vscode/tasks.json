@@ -19,6 +19,22 @@
                 "isDefault": true
             },
             "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Compilar módulo 02 (Fila de Eventos)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-g",
+                "src/02_fila_eventos/fila_eventos.cpp",
+                "src/02_fila_eventos/main.cpp",
+                "-o",
+                "build/02_fila_eventos"
+            ],
+            "group": "build",
+            "problemMatcher": ["$gcc"]
         }
     ]
 }
