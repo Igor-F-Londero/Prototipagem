@@ -6,7 +6,7 @@
 // Buffer circular de tamanho fixo para suavizar leituras do sensor HC-SR04.
 //
 // Por que "circular"? Porque em vez de criar um array novo toda hora,
-// a gente reaproveita sempre o mesmo espaço de memória: quando chega no
+// eu posso reaproveitar sempre o mesmo array em memória: quando chega no
 // fim, volta pro início e sobrescreve o valor mais antigo.
 //
 //   indice:   [0]  [1]  [2]  [3]  [4]
