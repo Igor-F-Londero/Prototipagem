@@ -3,7 +3,7 @@
 #include "buffer_circular.h"
 
 // Simula o HC-SR04: o gato está fixo a 20cm da torneira, mas o sensor
-// tem ruído e, de vez em quando, "erra feio" (leitura fantasma).
+// tem ruído e, de vez em quando erra feio (leitura fantasma).
 float simularLeituraSensor(std::mt19937& rng) {
     static std::normal_distribution<float> ruidoNormal(20.0f, 1.5f); // ruído normal
     static std::uniform_int_distribution<int> chanceErro(1, 20);      // 1 em 20 chances
